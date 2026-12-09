@@ -2,10 +2,10 @@
 schema_version: 1
 
 context:
-  version: "4.1.1"
-  min_astroid: "4.3.2"
-  max_astroid: "4.4"
-  python_check_max: "3.14"
+  version: "4.2.0"
+  min_astroid: "4.4.1"
+  max_astroid: "4.5"
+  python_check_max: "3.15"
 
 package:
   name: pylint
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pylint/pylint-${{ version }}.tar.gz
-  sha256: 47538540de0a563ff0b6cb781330944b0c9c1a130986ad1c183116ed37ec4538
+  sha256: 6549f5534b6236aaa0848657a049b1a87cf95613f2bc7927aeb8301f744307d2
 
 build:
   number: 0
