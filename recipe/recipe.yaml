@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   version: "4.2.1"
-  min_astroid: "4.4.1"
+  min_astroid: "4.4.2"
   max_astroid: "4.5"
   python_check_max: "3.15"
 
